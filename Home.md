@@ -2,6 +2,6 @@ AEM Webpack Example is a starter kit for setting up Webpack in new AEM projects 
 
 ***
 
-* [Replace SCSS with LESS](../Replace-SCSS-with-LESS)
+* [Replace SCSS with LESS](./Replace-SCSS-with-LESS)
 
 ***
