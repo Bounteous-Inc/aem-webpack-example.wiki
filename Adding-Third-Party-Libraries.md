@@ -27,5 +27,5 @@ webpack.bundles/components.bundle.js
 ```
 
 
-But what about Webpack’s tree shaking?
+### But what about Webpack’s tree shaking?
 In theory, tree shaking would be a great reason to process vendor libraries with Webpack to eliminate unused code out of vendor libraries. Unfortunately, tree shaking is only supported for JS files that use ES6 imports/exports. At the time of this writing, most libraries that are commonly used for front-end development in AEM are not written with using the ES2015 module syntax, thus `import` and `export`, so Webpack won’t eliminate any unused code. (See the lengthy discussion around this issue on Github.)
