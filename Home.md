@@ -2,6 +2,7 @@ AEM Webpack Example is a starter kit for setting up Webpack in new AEM projects 
 
 ***
 
+* [Adding Third Party Libraries](./Adding-Third-Party-Libraries)
 * [Replace SCSS with LESS](./Replace-SCSS-with-LESS)
 * [Watch file changes and auto deploy them to AEM](./Watch-file-changes-and-auto-deploy-them-to-AEM)
 
