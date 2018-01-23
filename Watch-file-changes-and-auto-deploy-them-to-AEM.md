@@ -2,7 +2,7 @@ By default, you have to run a Maven build in order to deploy code changes to a (
 
 There are multiple ways to achieve this, for example:
 * Develop code in Brackets editor with Adobe's [AEM Brackets Extension](https://helpx.adobe.com/experience-manager/6-3/sites/developing/using/aem-brackets.html)
-* Use [AEM Front](https://kevinw.de/aem-front/) which combines aemsync & BrowserSync modules
+* Use [AEM Front](https://kevinw.de/aem-front/) which combines aemsync & BrowserSync modules. AEM Front is automatically run when the `npm start` script of this project is used.
 * Use the original [aemsync](https://www.npmjs.com/package/aemsync) module
 
 # AEM Front
