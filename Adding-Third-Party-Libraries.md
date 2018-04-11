@@ -1,7 +1,7 @@
 
 There are various ways to include third party, or commonly referred to as ‘vendor’, libraries into AEM with the Webpack build process. You can see some of those ideas in [this thread](https://github.com/infielddigital/aem-webpack-example/issues/3). 
 
-Our recommendation is to include them with AEM’s ClientLibs and run them through AEM’s preprocessors directly. By keeping these libraries out of Webpack, you keep the build lean, you don’t increase Webpack’s processing time, and you avoid conflicts between the vendor library and your project-specific setup, such as ESLint rules.
+Our recommendation is to include them with AEM’s ClientLibs and only run them through AEM’s preprocessors, not through Webpack. By keeping these libraries out of Webpack, you keep the build lean, you don’t increase Webpack’s processing time, and you avoid conflicts between the vendor library and your project-specific setup, such as ESLint rules.
 
 ### Example: Bootstrap
 
