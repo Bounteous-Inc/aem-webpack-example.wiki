@@ -1,4 +1,4 @@
-This is how to run LESS files through Webpack instead SCSS files:
+This is how to run LESS files through Webpack instead of SCSS files:
 
 # Install new dependencies
 
