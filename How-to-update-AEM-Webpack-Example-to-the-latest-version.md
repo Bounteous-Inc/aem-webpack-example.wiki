@@ -21,6 +21,8 @@ For small version updates, you should be all set by now :)
 
 Other things you might want to check and update:
 
+- For bigger version changes, you might want to double-check the configuration defined in the [webpack.project](https://github.com/infielddigital/aem-webpack-example/blob/master/ui.apps/src/main/webpack.project/index.js) folder. If the core folder has some significant changes or new features, an adjustment of your project-specific configuration might be necessary or recommended.
+
 - Once in a while, the dependencies defined in our Maven build script change. Take a look at the `frontend-maven-plugin` configuration which is defined in [pom.xml](https://github.com/infielddigital/aem-webpack-example/tree/master/ui.apps) and make sure that version numbers and other options still make sense.
 
 - The [main](https://github.com/infielddigital/aem-webpack-example/tree/master/ui.apps/src/main) folder contains files that are neither part of `webpack.core` nor `webpack.project`, such as `.browserslistrc`. Make sure they're part of your setup and up-to-date.
